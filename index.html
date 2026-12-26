@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffdf43" />
+  <title>景到江南秋 · 群聊快乐制造报告</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <nav class="nav">
+    <a class="logo" href="#top"><span>景到江南秋</span><b>年度群聊捅破天</b></a>
+    <div class="nav-links"><a href="#numbers">战绩</a><a href="#timeline">时间线</a><a href="#moments">爆梗</a></div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="tag">FOR FRIENDS & FAMILY</div>
+        <h1>这一群人，<br><em>聊天真有点意思。</em></h1>
+        <p>聚餐、出行、足球、游戏、家常、吐槽和突然冒出来的诗。</p>
+        <a class="cta" href="#moments">翻开爆梗本 <span>↘</span></a>
+      </div>
+      <div class="hero-sticker">
+        <div class="bubble bubble-a">新年快乐</div>
+        <div class="bubble bubble-b">到底几点？</div>
+        <div class="bubble bubble-c">又在喷我？</div>
+        <div class="chat-stack">
+          <div class="face">☺</div>
+          <div class="line"></div>
+          <div class="line short"></div>
+          <div class="line"></div>
+        </div>
+        <div class="stamp">快乐<br>留痕</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Highlights">
+      <div>聚餐排期大赛 <b>•</b> 红包手气鉴定 <b>•</b> 足球/游戏云评审 <b>•</b> 家常最热烈 <b>•</b> 旅行计划总在变 <b>•</b></div>
+    </section>
+
+    <section class="numbers" id="numbers">
+      <header class="section-title">
+        <p>THE NUMBERS</p>
+        <h2>群聊战绩公布</h2>
+      </header>
+      <div class="number-grid">
+        <article class="number-card yellow"><strong id="totalMessages">—</strong><span>条聊天消息</span><small>够开一本巨著</small></article>
+        <article class="number-card pink"><strong id="incomingMessages">—</strong><span>条收到的消息</span><small>热闹是大家的</small></article>
+        <article class="number-card blue"><strong id="recordCount">—</strong><span>条归纳记忆</span><small>精华与糊涂账</small></article>
+        <article class="number-card green"><strong id="monthCount">—</strong><span>个月份记录</span><small>一年很快就过去了</small></article>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <header class="section-title">
+        <p>OUR TIMELINE</p>
+        <h2>这一年，发生了不少事</h2>
+      </header>
+      <div class="timeline-wrap">
+        <div class="timeline-track" id="timelineTrack"></div>
+      </div>
+    </section>
+
+    <section class="moments" id="moments">
+      <header class="moments-head">
+        <div class="section-title">
+          <p>GROUP CHAT FILES</p>
+          <h2>爆梗收藏夹</h2>
+        </div>
+        <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="搜一个梗、一个话题…" /></div>
+      </header>
+      <div class="filters" id="filters"></div>
+      <div class="meme-grid" id="memeGrid"></div>
+      <div class="load-row"><button id="loadMore">再翻几条</button><span id="resultCount"></span></div>
+    </section>
+
+    <section class="finale">
+      <div class="doodle">☺</div>
+      <p>END OF THIS CHAPTER</p>
+      <h2>下次群聊，再见。</h2>
+      <div class="mini-stickers"><span>聚餐？</span><span>别鸽</span><span>红包呢</span></div>
+    </section>
+  </main>
+
+  <footer>Made for a very lively group chat</footer>
+  <script src="./app.js"></script>
+</body>
+</html>
