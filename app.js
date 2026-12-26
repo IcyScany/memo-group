@@ -14,7 +14,8 @@ let active="all";
 let visible=18;
 
 const fmt=n=>new Intl.NumberFormat("zh-CN").format(n||0);
-const esc=value=>{const el=document.createElement("div");el.textContent=value==null?"":String(value);return el.innerHTML};
+const displayText=value=>String(value==null?"":value).replace(/“我”/g,"灿哥");
+const esc=value=>{const el=document.createElement("div");el.textContent=displayText(value);return el.innerHTML};
 function timeOf(r){return r.occurredTime||r.occurredAt||r.plannedTime||r.discussionTime||r.time||null}
 function dateOf(v){if(!v)return "";const d=new Date(v*1000);if(Number.isNaN(d.getTime()))return "";return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")}`}
 
